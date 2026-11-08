@@ -20,6 +20,8 @@
   --color-green: rgb(0, 128, 0);
   --color-orange: rgba(128, 38, 0, 0.68);
   --color-heart: #e98998;
+
+  --border-radius: 15px;
 }
 a {
   text-decoration: none;
@@ -46,7 +48,7 @@ dd {
 body {
   background-color: var(--color-back-main);
   font-family: 'Raleway', sans-serif;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.2;
   color: var(--main-color-text);
 }
@@ -54,23 +56,27 @@ body {
 .container {
   max-width: 1400px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 30px;
 }
 
 .header {
-  padding-top: 7px;
+  padding: 15px;
   position: sticky;
   top: 0;
   z-index: 1;
   background-color: var(--color-back-main);
 }
-.header__list-item {
-  border: 1px solid var(--color-accent);
-  border-radius: 12px;
-  background-color: var(--color-accent);
+.header__list {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
 }
-.header__list-item:not(:last-child) {
-  margin-bottom: 10px;
+.header__list-item {
+  padding: 10px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--border-radius);
+  background-color: var(--color-accent);
 }
 .header__list-item > a:hover,
 .header__list-item > a:focus {
@@ -95,6 +101,25 @@ body {
   font-size: 50px;
   color: var(--color-text-accent);
 }
+.about__content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-around;
+}
+.about__img-container {
+  flex-shrink: 0;
+}
+.about__img-container img {
+  width: 100%;
+  border-radius: var(--border-radius);
+}
+.about__description {
+  padding: 20px;
+  max-width: 700px;
+  background-color: var(--color-white);
+  border-radius: var(--border-radius);
+}
 .about p {
   color: var(--color-text-accent);
 }
@@ -108,11 +133,13 @@ body {
 }
 .prefer__title {
   color: var(--color-title);
+  font-size: 30px;
   font-style: italic;
   margin-bottom: 10px;
 }
 .prefer__title::after {
   content: '\2665';
+  margin-left: 10px;
 }
 .prefer__title + p,
 .prefer-film__list li:last-child {
@@ -124,61 +151,112 @@ body {
   font-style: italic;
 }
 .prefer__subtitle {
+  font-size: 24px;
   margin: 10px;
 }
 .prefer__description {
   margin-bottom: 10px;
 }
+.prefer__lists {
+  display: flex;
+  gap: 30px;
+}
 .films {
+  padding: 20px;
   position: relative;
+  flex-basis: calc((100% - 30px) / 2);
+  background-color: var(--color-white);
+  border-radius: var(--border-radius);
 }
 .prefer-film__list {
   list-style: circle;
-  background-color: var(--color-white);
-  border-radius: 12px;
   padding-left: 20px;
+  padding-top: 20px;
 }
 .prefer-film__item:not(:last-child) {
-  margin-bottom: 7px;
+  margin-bottom: 15px;
 }
 .popcorn__icon {
-  width: 80px;
-  height: 80px;
+  width: 100px;
+  height: 100px;
   position: absolute;
-  left: 315px;
-  bottom: 0;
+  right: 93px;
+  bottom: 30px;
 }
-.prefer-music__list {
+.music {
+  padding: 20px;
+  flex-basis: calc((100% - 30px) / 2);
   background-color: var(--color-white);
-  border-radius: 12px;
+  border-radius: var(--border-radius);
 }
 .prefer-music__list dt {
   background-color: var(--color-accent);
   border-radius: 15px;
+  padding: 3px 5px;
+  display: inline-block;
+  min-width: 150px;
 }
 .prefer-music__list dd {
-  padding-left: 20px;
+  padding-left: 100px;
 }
 
 .hobby {
   background: var(--color-back-3);
   padding: 20px 0;
 }
+.hobby__container{
+  display: flex;
+  gap: 30px;
+}
+.hobby__content{
+  align-self: center;
+}
+.hobby__list{
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.hobby__list-item{
+  width: 300px;
+  height: 300px;
+}
+.hobby__list-item-3{
+  grid-column: span 2;
+  width: 610px;
+  height: 310px;
+}
+.hobby__list-img{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: var(--border-radius);
+}
 .hobby__title {
-  margin-bottom: 10px;
+  font-size: 30px;
+  margin-bottom: 30px;
+}
+.hobby__title::after{
+  content: '\1f9f6';
 }
 .hobby__description {
-  margin-bottom: 10px;
+  margin-bottom: 30px;
 }
 
 .contact {
-  margin: 20px 0;
+  padding: 20px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-back-4);
+  color: var(--color-white);
 }
 .contact__address-link {
-  border: 5px double var(--color-back-4);
+  padding: 7px;
+  font-style: normal;
+  border: 5px double var(--color-white);
 }
 .contact__address-link:not(:last-child) {
-  margin-right: 10px;
+  margin-right: 20px;
 }
 .contact__address-link:hover,
 .contact__address-link:focus {
@@ -186,6 +264,7 @@ body {
 }
 .contact__address-link::before {
   content: '\2709';
+  padding-right: 10px;
 }
 /* Цей селектор має найбільшу специфічність (0, 2, 2) */
 .contact__address a:last-of-type::before {
@@ -194,7 +273,7 @@ body {
 
 .heart {
   position: fixed;
-  left: 20px;
+  left: 5px;
   bottom: 10px;
   font-size: 35px;
   color: var(--color-heart);

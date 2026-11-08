@@ -51,22 +51,28 @@
       <section id="about" class="about">
         <div class="container">
           <h1 class="about__title hero__title">About me</h1>
-          <img
-            src="./images/me.jpg"
-            alt="A girl against the background of the ocean"
-            width="500"
-            height="700"
-            class="about__img"
-          />
-          <p class="about__description">
-            Hi! My name is Anastasiia Shapovalova. I am from Ukraine. I lived in
-            Zapporizhzhia and after I moved to Ireland.
-          </p>
-          <p class="about__description">
-            I studied in ukrainian academy for speech therapist. But now I can`t
-            work with children and discovered Front-end for me. I like work with
-            code and I want to deepen my knowleges in this area.
-          </p>
+          <div class="about__content">
+            <div class="about__img-container">
+              <img
+                src="./images/me.jpg"
+                alt="A girl against the background of the ocean"
+                width="500"
+                height="600"
+                class="about__img"
+              />
+            </div>
+            <div class="about__description">
+              <p>
+                Hi! My name is Anastasiia Shapovalova. I am from Ukraine. I
+                lived in Zapporizhzhia and after I moved to Ireland.
+              </p>
+              <p>
+                I studied in ukrainian academy for speech therapist. But now I
+                can`t work with children and discovered Front-end for me. I like
+                work with code and I want to deepen my knowleges in this area.
+              </p>
+            </div>
+          </div>
         </div>
       </section>
       <section id="prefer" class="prefer">
@@ -75,63 +81,71 @@
           <p class="prefer__description">
             In this section I would like to preset my favorite films and music.
           </p>
-          <div class="films">
-            <h3 class="prefer__subtitle">My favorite films</h3>
-            <p class="prefer__description">
-              Start with films. In general, I like romantic comedy, ection and
-              detective. So, a little list with films.
-            </p>
-            <ul class="prefer-film__list">
-              <li class="prefer-film__item">The Hating Game (2021)</li>
-              <li class="prefer-film__item">Sherloc (2010-2017)</li>
-              <li class="prefer-film__item">
-                Pirates of the Caribbean (all parts)
-              </li>
-            </ul>
-            <img
-              src="./images/popcorn.png"
-              alt="Popcorn basket"
-              class="popcorn__icon"
-            />
+          <div class="prefer__lists">
+            <div class="films">
+              <h3 class="prefer__subtitle">My favorite films</h3>
+              <p class="prefer__description">
+                Start with films. In general, I like romantic comedy, ection and
+                detective. So, a little list with films.
+              </p>
+              <ul class="prefer-film__list">
+                <li class="prefer-film__item">The Hating Game (2021)</li>
+                <li class="prefer-film__item">Sherloc (2010-2017)</li>
+                <li class="prefer-film__item">
+                  Pirates of the Caribbean (all parts)
+                </li>
+              </ul>
+              <img
+                src="./images/popcorn.png"
+                alt="Popcorn basket"
+                class="popcorn__icon"
+              />
+            </div>
+            <div class="music">
+              <h3 class="prefer__subtitle">My favorite music</h3>
+              <p class="prefer__description">
+                About my favorite music. I prefer different music, but more it`s
+                rock music in many genres. So, a little list with rock
+                performers and their songs.
+              </p>
+              <dl class="prefer-music__list">
+                <dt>DDT</dt>
+                <dd>
+                  Чайковський, За тобой прийшли, Родина, Волки в тире, Херь
+                </dd>
+                <dt>Rammstein</dt>
+                <dd>
+                  Haifish, Deutchland, Spring, Führe mich, Ich will, Armee der
+                  Tristen, Ausländer
+                </dd>
+                <dt>Metallica</dt>
+                <dd>Enter Sandman</dd>
+                <dt>Жадан і собаки</dt>
+                <dd>Троєщина, Мальви, Автозак, Мадонна</dd>
+              </dl>
+            </div>
           </div>
-          <h3 class="prefer__subtitle">My favorite music</h3>
-          <p class="prefer__description">
-            About my favorite music. I prefer different music, but more it`s
-            rock music in many genres. So, a little list with rock performers
-            and their songs.
-          </p>
-          <dl class="prefer-music__list">
-            <dt>DDT</dt>
-            <dd>Чайковський, За тобой прийшли, Родина, Волки в тире, Херь</dd>
-            <dt>Rammstein</dt>
-            <dd>
-              Haifish, Deutchland, Spring, Führe mich, Ich will, Armee der
-              Tristen, Ausländer
-            </dd>
-            <dt>Metallica</dt>
-            <dd>Enter Sandman</dd>
-            <dt>Жадан і собаки</dt>
-            <dd>Троєщина, Мальви, Автозак, Мадонна</dd>
-          </dl>
         </div>
       </section>
       <section id="hobby" class="hobby">
-        <div class="container">
-          <h2 class="hobby__title">My hobbies</h2>
-          <p class="hobby__description">
-            I have a little bit hobbies. There are knitting and reading. A
-            little about each.
-          </p>
-          <p class="hobby__description">
-            I like reading romantic books. Always I use a special platform -
-            BookNet. In this platform I can read books from ukrainian author.
-            It`s so interesting and I have some my favorite books and authors.
-          </p>
-          <p class="hobby__description">
-            If we speak about knitting, I do it with special yarn. It has
-            already has pre-formed loops. In my count I have some products. And
-            want to show them.
-          </p>
+        <div class="container hobby__container">
+          <div class="hobby__content">
+            <h2 class="hobby__title">My hobbies</h2>
+            <p class="hobby__description">
+              I have a little bit hobbies. There are knitting and reading. A
+              little about each.
+            </p>
+            <p class="hobby__description">
+              I like reading romantic books. Always I use a special platform -
+              BookNet. In this platform I can read books from ukrainian author.
+              It`s so interesting and I have some my favorite books and authors.
+            </p>
+            <p class="hobby__description">
+              If we speak about knitting, I do it with special yarn. It has
+              already has pre-formed loops. In my count I have some products.
+              And want to show them.
+            </p>
+          </div>
           <ul class="hobby__list">
             <li class="hobby__list-item">
               <img
@@ -151,7 +165,7 @@
                 class="hobby__list-img"
               />
             </li>
-            <li class="hobby__list-item">
+            <li class="hobby__list-item-3">
               <img
                 src="./images/plaid.jpg"
                 alt="Beige throw blanket"
