@@ -1,0 +1,21 @@
+@use '../utils/vars';
+
+.register__form {
+  border: 2px dashed vars.$color-text-accent;
+
+  & label,
+  & legend {
+    color: vars.$color-back-4;
+    font-weight: 600;
+  }
+
+  &input:not(.option) {
+    background: vars.$color-grey;
+    border: 1px solid vars.$color-black;
+  }
+}
+.btn__form {
+  background: vars.$color-accent;
+  color: vars.$color-title;
+  font-weight: 600;
+}

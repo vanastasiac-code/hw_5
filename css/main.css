@@ -1,0 +1,392 @@
+@charset "UTF-8";
+.contact, .header__list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.price table, .category table, .results table {
+  border: 1px solid #000;
+  border-collapse: collapse;
+}
+
+.header {
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: #fff2e1;
+}
+.header__list {
+  gap: 10px;
+}
+.header__list-item {
+  padding: 10px;
+  border: 1px solid #ffc5c5;
+  border-radius: 15px;
+  background-color: #ffc5c5;
+}
+.header__list-item > a {
+  transition: color 0.2s linear;
+}
+.header__list-item > a:hover, .header__list-item > a:focus {
+  color: #fff;
+}
+
+.contact {
+  padding: 20px 0;
+  background-color: #232b58;
+  color: #fff;
+}
+.contact__address-link {
+  padding: 7px;
+  font-style: normal;
+  border: 5px double #fff;
+  transition: color 0.2s linear;
+}
+.contact__address-link:not(:last-child) {
+  margin-right: 20px;
+}
+.contact__address-link:hover, .contact__address-link:focus {
+  color: rgb(255, 0, 0);
+}
+.contact__address-link::before {
+  content: "✉";
+  padding-right: 10px;
+}
+.contact__address a:last-of-type::before {
+  content: " ☏";
+}
+
+.heart {
+  position: fixed;
+  left: 5px;
+  bottom: 10px;
+  font-size: 35px;
+  color: #e98998;
+}
+
+.about {
+  background-color: #ffd3d3;
+  background-image: url(../../images/back.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px 0;
+}
+.about__title::first-letter {
+  font-size: 50px;
+  line-height: 1.3;
+  color: #3845ff;
+}
+.about__content {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-around;
+}
+.about__img-container {
+  flex-shrink: 0;
+}
+.about__img-container img {
+  width: 100%;
+  border-radius: 15px;
+}
+.about__description {
+  padding: 20px;
+  max-width: 700px;
+  background-color: #fff;
+  border-radius: 15px;
+}
+.about p {
+  color: #3845ff;
+}
+.about p:not(:last-child) {
+  margin-bottom: 10px;
+}
+
+.hero__title {
+  color: #00054f;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.hobby {
+  background: linear-gradient(90deg, rgb(128, 202, 255) 0%, rgb(255, 255, 255) 50%, rgb(128, 202, 255) 100%);
+  padding: 20px 0;
+}
+.hobby__container {
+  display: flex;
+  gap: 30px;
+}
+.hobby__content {
+  align-self: center;
+}
+.hobby__list {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(2, 1fr);
+}
+.hobby__list-item {
+  width: 300px;
+  height: 300px;
+}
+.hobby__list-item-3 {
+  grid-column: span 2;
+  width: 610px;
+  height: 310px;
+}
+.hobby__list-img {
+  object-fit: cover;
+  border-radius: 15px;
+}
+.hobby__title {
+  font-size: 30px;
+  line-height: 1.3;
+  margin-bottom: 30px;
+}
+.hobby__title::after {
+  content: "🧶";
+}
+.hobby__description {
+  margin-bottom: 30px;
+}
+
+.prefer {
+  background-color: #d3ffd6;
+  padding: 20px 0;
+}
+.prefer__title {
+  color: #00054f;
+  font-size: 30px;
+  line-height: 1.4;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.prefer__title__title::after {
+  content: "♥";
+  margin-left: 10px;
+}
+.prefer__subtitle {
+  font-size: 24px;
+  margin: 10px;
+}
+.prefer__description {
+  margin-bottom: 10px;
+}
+.prefer__lists {
+  display: flex;
+  gap: 30px;
+}
+
+.films {
+  padding: 20px;
+  position: relative;
+  flex-basis: calc((100% - 30px) / 2);
+  background-color: #fff;
+  border-radius: 15px;
+}
+
+.prefer-film__list {
+  list-style: circle;
+  padding-left: 20px;
+  padding-top: 20px;
+}
+.prefer-film__item:not(:last-child) {
+  margin-bottom: 15px;
+}
+
+.music {
+  padding: 20px;
+  flex-basis: calc((100% - 30px) / 2);
+  background-color: #fff;
+  border-radius: 15px;
+}
+
+.prefer-music__list dt {
+  background-color: #ffc5c5;
+  border-radius: 15px;
+  padding: 3px 5px;
+  display: inline-block;
+  min-width: 150px;
+}
+.prefer-music__list dd {
+  padding-left: 100px;
+}
+
+.prefer__title + p,
+.prefer-film__list li:last-child {
+  font-weight: 700;
+}
+
+.prefer > h3,
+.hobby__title,
+.prefer-film__list li:first-child {
+  font-style: italic;
+}
+
+.popcorn {
+  width: 130px;
+  height: 130px;
+  position: absolute;
+  right: 93px;
+  bottom: 30px;
+}
+.popcorn img {
+  width: 100%;
+  display: block;
+  animation: popcorn-pop 1.2s ease-in-out infinite;
+}
+
+.kernel {
+  position: absolute;
+  width: 12px;
+  height: 10px;
+  background: #ffdc9c;
+  border-radius: 50%;
+  box-shadow: -4px -3px 0 #ffe7b8, 4px -2px 0 #ffd58b, 2px 3px 0 #f8c779;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.kernel1 {
+  top: 9%;
+  left: 21%;
+}
+
+.kernel2 {
+  top: 20%;
+  left: 48%;
+}
+
+.kernel3 {
+  top: 25%;
+  right: 20%;
+}
+
+.kernel2 {
+  animation-delay: 0.3s;
+}
+
+.kernel3 {
+  animation-delay: 0.6s;
+}
+
+.popcorn img {
+  animation: popcorn-move 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes popcorn-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(15px) scale(0.5);
+  }
+  25% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-35px) scale(1);
+  }
+  75% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(15px) scale(0.5);
+  }
+}
+@keyframes popcorn-move {
+  from {
+    transform: rotate(-5deg);
+  }
+  to {
+    transform: rotate(5deg);
+  }
+}
+body {
+  background-color: #fff2e1;
+  font-family: "Raleway", sans-serif;
+  font-size: 18px;
+  line-height: 1.2;
+  color: #00032d;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}
+
+.register__form {
+  border: 2px dashed #3845ff;
+}
+.register__form label, .register__form legend {
+  color: #232b58;
+  font-weight: 600;
+}
+.register__forminput:not(.option) {
+  background: rgba(210, 207, 207, 0.6980392157);
+  border: 1px solid #000;
+}
+
+.btn__form {
+  background: #ffc5c5;
+  color: #00054f;
+  font-weight: 600;
+}
+
+.table__title {
+  font-style: italic;
+}
+
+.table-cell th, .table-cell td {
+  border: 1px solid #000;
+}
+.table-cell th {
+  text-align: center;
+}
+.table-cell .border-bottom {
+  border-bottom: none;
+}
+.table-cell .border-top {
+  border-top: none;
+}
+
+.price table {
+  background-color: rgb(0, 128, 0);
+}
+
+.category table {
+  background-color: rgba(128, 38, 0, 0.68);
+}
+
+.results table {
+  background-color: #ffd3d3;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+:where(ul) {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+ul,
+li,
+dl,
+dt,
+dd {
+  margin: 0;
+  padding: 0;
+}/*# sourceMappingURL=main.css.map */

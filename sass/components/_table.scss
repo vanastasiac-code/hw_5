@@ -1,0 +1,33 @@
+@use '../utils/vars';
+@use '../utils/placeholder';
+
+.table__title {
+  font-style: italic;
+}
+.table-cell {
+  & th,
+  & td {
+    border: 1px solid vars.$color-black;
+  }
+  & th {
+    text-align: center;
+  }
+  & .border-bottom {
+    border-bottom: none;
+  }
+  & .border-top {
+    border-top: none;
+  }
+}
+.price table {
+  background-color: vars.$color-green;
+  @extend %table_back;
+}
+.category table {
+  background-color: vars.$color-orange;
+  @extend %table_back;
+}
+.results table {
+  background-color: vars.$color-back-1;
+  @extend %table_back;
+}

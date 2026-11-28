@@ -1,0 +1,15 @@
+@use '../utils/vars';
+@use '../utils/mixin';
+
+body {
+  background-color: vars.$color-back-main;
+  font-family: 'Raleway', sans-serif;
+  @include mixin.font(18px, 1.2);
+  color: vars.$main-color-text;
+}
+
+.container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 30px;
+}

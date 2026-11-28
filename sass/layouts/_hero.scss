@@ -1,0 +1,53 @@
+@use '../utils/vars';
+@use '../utils/mixin';
+
+.about {
+  background-color: vars.$color-back-1;
+  background-image: url(../../images/back.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 20px 0;
+
+  &__title::first-letter {
+    @include mixin.font(50px, 1.3);
+    color: vars.$color-text-accent;
+  }
+
+  &__content {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+    justify-content: space-around;
+  }
+
+  &__img-container {
+    flex-shrink: 0;
+
+    & img {
+      width: 100%;
+      border-radius: vars.$border-radius;
+    }
+  }
+
+  &__description {
+    padding: 20px;
+    max-width: 700px;
+    background-color: vars.$color-white;
+    border-radius: vars.$border-radius;
+  }
+
+  & p {
+    color: vars.$color-text-accent;
+
+    &:not(:last-child) {
+      margin-bottom: 10px;
+    }
+  }
+}
+.hero__title {
+  color: vars.$color-title;
+  text-align: center;
+  font-style: italic;
+  margin-bottom: 20px;
+}

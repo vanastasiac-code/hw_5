@@ -1,0 +1,79 @@
+@use '../utils/vars';
+@use '../utils/mixin';
+
+.prefer {
+  background-color: vars.$color-back-2;
+  padding: 20px 0;
+
+  &__title {
+    color: vars.$color-title;
+    @include mixin.font(30px, 1.4);
+    font-style: italic;
+    margin-bottom: 10px;
+
+    &__title::after {
+      content: '\2665';
+      margin-left: 10px;
+    }
+  }
+
+  &__subtitle {
+    font-size: 24px;
+    margin: 10px;
+  }
+
+  &__description {
+    margin-bottom: 10px;
+  }
+
+  &__lists {
+    display: flex;
+    gap: 30px;
+  }
+}
+.films {
+  padding: 20px;
+  position: relative;
+  flex-basis: calc((100% - 30px) / 2);
+  background-color: vars.$color-white;
+  border-radius: vars.$border-radius;
+}
+.prefer-film {
+  &__list {
+    list-style: circle;
+    padding-left: 20px;
+    padding-top: 20px;
+  }
+
+  &__item:not(:last-child) {
+    margin-bottom: 15px;
+  }
+}
+.music {
+  padding: 20px;
+  flex-basis: calc((100% - 30px) / 2);
+  background-color: vars.$color-white;
+  border-radius: vars.$border-radius;
+}
+.prefer-music__list {
+  & dt {
+    background-color: vars.$color-accent;
+    border-radius: 15px;
+    padding: 3px 5px;
+    display: inline-block;
+    min-width: 150px;
+  }
+  & dd {
+    padding-left: 100px;
+  }
+}
+
+.prefer__title + p,
+.prefer-film__list li:last-child {
+  font-weight: 700;
+}
+.prefer > h3,
+.hobby__title,
+.prefer-film__list li:first-child {
+  font-style: italic;
+}

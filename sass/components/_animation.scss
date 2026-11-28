@@ -1,0 +1,90 @@
+@use '../utils/vars';
+
+.popcorn {
+  width: 130px;
+  height: 130px;
+  position: absolute;
+  right: 93px;
+  bottom: 30px;
+
+  & img {
+    width: 100%;
+    display: block;
+    animation: popcorn-pop 1.2s ease-in-out infinite;
+  }
+}
+.kernel {
+  position: absolute;
+  width: 12px;
+  height: 10px;
+  background: #ffdc9c;
+  border-radius: 50%;
+  box-shadow:
+    -4px -3px 0 #ffe7b8,
+    4px -2px 0 #ffd58b,
+    2px 3px 0 #f8c779;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.kernel1 {
+  top: 9%;
+  left: 21%;
+}
+
+.kernel2 {
+  top: 20%;
+  left: 48%;
+}
+
+.kernel3 {
+  top: 25%;
+  right: 20%;
+}
+
+.kernel2 {
+  animation-delay: 0.3s;
+}
+
+.kernel3 {
+  animation-delay: 0.6s;
+}
+
+.popcorn img {
+  animation: popcorn-move 0.6s ease-in-out infinite alternate;
+}
+
+@keyframes popcorn-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(15px) scale(0.5);
+  }
+
+  25% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateY(-35px) scale(1);
+  }
+
+  75% {
+    opacity: 1;
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(15px) scale(0.5);
+  }
+}
+
+@keyframes popcorn-move {
+  from {
+    transform: rotate(-5deg);
+  }
+
+  to {
+    transform: rotate(5deg);
+  }
+}

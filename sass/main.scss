@@ -1,0 +1,12 @@
+@use './layouts/header';
+@use './layouts/footer';
+@use './layouts/hero';
+@use './layouts/hobby';
+@use './layouts/prefer';
+
+@use './components/animation';
+@use './components/container';
+@use './components/form';
+@use './components/table';
+
+@use './utils/reset';

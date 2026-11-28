@@ -1,0 +1,21 @@
+a {
+  text-decoration: none;
+  color: inherit;
+}
+:where(ul) {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+ul,
+li,
+dl,
+dt,
+dd {
+  margin: 0;
+  padding: 0;
+}

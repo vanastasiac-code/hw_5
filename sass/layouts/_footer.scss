@@ -1,0 +1,42 @@
+@use '../utils/vars';
+@use '../utils/placeholder';
+
+.contact {
+  padding: 20px 0;
+  @extend %flex;
+  background-color: vars.$color-back-4;
+  color: vars.$color-white;
+
+  &__address-link {
+    padding: 7px;
+    font-style: normal;
+    border: 5px double vars.$color-white;
+    transition: color 0.2s linear;
+
+    &:not(:last-child) {
+      margin-right: 20px;
+    }
+
+    &:hover,
+    &:focus {
+      color: vars.$color-red;
+    }
+
+    &::before {
+      content: '\2709';
+      padding-right: 10px;
+    }
+  }
+
+  &__address a:last-of-type::before {
+    content: ' \260F ';
+  }
+}
+
+.heart {
+  position: fixed;
+  left: 5px;
+  bottom: 10px;
+  font-size: 35px;
+  color: vars.$color-heart;
+}

@@ -1,0 +1,12 @@
+@use './vars';
+
+%flex {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+%table_back {
+  border: 1px solid vars.$color-black;
+  border-collapse: collapse;
+}

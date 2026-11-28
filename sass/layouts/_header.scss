@@ -1,0 +1,31 @@
+@use '../utils/vars';
+@use '../utils/placeholder';
+
+.header {
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background-color: vars.$color-back-main;
+
+  &__list {
+    @extend %flex;
+    gap: 10px;
+
+    &-item {
+      padding: 10px;
+      border: 1px solid vars.$color-accent;
+      border-radius: vars.$border-radius;
+      background-color: vars.$color-accent;
+
+      & > a {
+        transition: color 0.2s linear;
+
+        &:hover,
+        &:focus {
+          color: vars.$color-white;
+        }
+      }
+    }
+  }
+}
