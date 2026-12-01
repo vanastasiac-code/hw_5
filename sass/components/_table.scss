@@ -1,5 +1,4 @@
-@use '../utils/vars';
-@use '../utils/placeholder';
+@use '../utils' as *;
 
 .table__title {
   font-style: italic;
@@ -7,7 +6,7 @@
 .table-cell {
   & th,
   & td {
-    border: 1px solid vars.$color-black;
+    border: 1px solid $color-black;
   }
   & th {
     text-align: center;
@@ -20,14 +19,14 @@
   }
 }
 .price table {
-  background-color: vars.$color-green;
+  background-color: $color-green;
   @extend %table_back;
 }
 .category table {
-  background-color: vars.$color-orange;
+  background-color: $color-orange;
   @extend %table_back;
 }
 .results table {
-  background-color: vars.$color-back-1;
+  background-color: $color-back-1;
   @extend %table_back;
 }

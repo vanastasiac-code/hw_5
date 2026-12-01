@@ -1,21 +1,21 @@
-@use '../utils/vars';
+@use '../utils' as *;
 
 .register__form {
-  border: 2px dashed vars.$color-text-accent;
+  border: 2px dashed $color-text-accent;
 
   & label,
   & legend {
-    color: vars.$color-back-4;
+    color: $color-back-4;
     font-weight: 600;
   }
 
   &input:not(.option) {
-    background: vars.$color-grey;
-    border: 1px solid vars.$color-black;
+    background: $color-grey;
+    border: 1px solid $color-black;
   }
 }
 .btn__form {
-  background: vars.$color-accent;
-  color: vars.$color-title;
+  background: $color-accent;
+  color: $color-title;
   font-weight: 600;
 }

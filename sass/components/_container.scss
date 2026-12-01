@@ -1,11 +1,10 @@
-@use '../utils/vars';
-@use '../utils/mixin';
+@use '../utils' as *;
 
 body {
-  background-color: vars.$color-back-main;
+  background-color: $color-back-main;
   font-family: 'Raleway', sans-serif;
-  @include mixin.font(18px, 1.2);
-  color: vars.$main-color-text;
+  @include font(18px, 1.2);
+  color: $main-color-text;
 }
 
 .container {

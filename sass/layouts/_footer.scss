@@ -1,16 +1,15 @@
-@use '../utils/vars';
-@use '../utils/placeholder';
+@use '../utils' as *;
 
 .contact {
   padding: 20px 0;
   @extend %flex;
-  background-color: vars.$color-back-4;
-  color: vars.$color-white;
+  background-color: $color-back-4;
+  color: $color-white;
 
   &__address-link {
     padding: 7px;
     font-style: normal;
-    border: 5px double vars.$color-white;
+    border: 5px double $color-white;
     transition: color 0.2s linear;
 
     &:not(:last-child) {
@@ -19,7 +18,7 @@
 
     &:hover,
     &:focus {
-      color: vars.$color-red;
+      color: $color-red;
     }
 
     &::before {
@@ -38,5 +37,5 @@
   left: 5px;
   bottom: 10px;
   font-size: 35px;
-  color: vars.$color-heart;
+  color: $color-heart;
 }
